@@ -23,7 +23,7 @@ export function BrandMark({
     <div className="inline-flex items-center gap-3">
       {/* Heritage Botanical Crest Emblem */}
 
-      <img src="public/favicon.ico" alt="logo" className="h-12" />
+      <img src="favicon.ico" alt="logo" className="h-12" />
 
       <div className="flex flex-col">
         <span
