@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #164A2E;
+  --color-forest-deep: #103722;
+  --color-forest-soft: #EBF2EE;
+  --color-saffron: #D99B1E;
+  --color-saffron-bright: #E5AE32;
+  --color-saffron-ink: #8A5C04;
+  --color-saffron-soft: #FAF1DC;
+  --color-crimson: #B8251E;
+  --color-crimson-deep: #941C16;
+  --color-crimson-soft: #F9E9E7;
+  --color-ivory: #FBF7F0;
+  --color-parchment: #F3ECE0;
+  --color-espresso: #231A14;
+  --color-espresso-muted: #57463A;
+  --color-rule: #DED3C3;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-espresso);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-forest);
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle organic grain overlay reminiscent of printed spice trade ledgers */
+.paper-grain {
+  background-image: radial-gradient(rgba(35, 26, 20, 0.035) 0.75px, transparent 0.75px);
+  background-size: 16px 16px;
+}
+
+/* Fine botanical dashed/ruled accent line */
+.ledger-rule {
+  height: 1px;
+  background-color: var(--color-rule);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
